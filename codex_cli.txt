@@ -1,0 +1,14 @@
+https://developers.openai.com/
+https://developers.openai.com/codex
+https://developers.openai.com/codex/changelog
+https://help.openai.com/en/articles/11369540-codex-in-chatgpt
+https://developers.openai.com/codex/cli
+https://developers.openai.com/codex/ide
+https://developers.openai.com/codex/cloud
+https://developers.openai.com/codex/cloud/code-review
+https://developers.openai.com/codex/prompting
+https://developers.openai.com/codex/cloud/environments
+https://developers.openai.com/codex/cloud/agent-internet
+https://developers.openai.com/codex/enterprise
+https://agents.md/
+https://github.com/openai/codex

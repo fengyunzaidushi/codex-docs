@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(d:\\github\\2015\\09\\codex-docs/**)",
+      "WebFetch(domain:developers.openai.com)",
+      "WebFetch(domain:developers.openai.com)",
+      "WebFetch(domain:developers.openai.com)",
+      "WebFetch(domain:help.openai.com)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:agents.md)",
+      "WebSearch"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
